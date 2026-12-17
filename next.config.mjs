@@ -8,6 +8,7 @@ const nextConfig = {
   i18n,
 
   images: {
+    unoptimized: true,
     formats: ["image/avif", "image/webp"],
     remotePatterns: [
       {

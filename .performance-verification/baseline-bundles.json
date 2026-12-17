@@ -1,0 +1,201 @@
+{
+  "createdAt": "2026-10-29T18:21:57.251Z",
+  "note": "Pre-optimization production build, Next build --webpack",
+  "routes": {
+    "/": {
+      "rawJsBytes": 458229,
+      "files": [
+        {
+          "file": "static/chunks/webpack-286d2994ba75f3ab.js",
+          "bytes": 4702
+        },
+        {
+          "file": "static/chunks/framework-ebc25da175bbb8c2.js",
+          "bytes": 189705
+        },
+        {
+          "file": "static/chunks/main-a83beeee0bb7572c.js",
+          "bytes": 131099
+        },
+        {
+          "file": "static/chunks/428-0bcaea2ee3a7f57d.js",
+          "bytes": 101383
+        },
+        {
+          "file": "static/chunks/479-848369d03722d363.js",
+          "bytes": 12325
+        },
+        {
+          "file": "static/chunks/476-41b8f2afe6cedee7.js",
+          "bytes": 10318
+        },
+        {
+          "file": "static/chunks/pages/index-cefc84f36db4b68e.js",
+          "bytes": 8697
+        }
+      ]
+    },
+    "/appartamenti": {
+      "rawJsBytes": 459294,
+      "files": [
+        {
+          "file": "static/chunks/webpack-286d2994ba75f3ab.js",
+          "bytes": 4702
+        },
+        {
+          "file": "static/chunks/framework-ebc25da175bbb8c2.js",
+          "bytes": 189705
+        },
+        {
+          "file": "static/chunks/main-a83beeee0bb7572c.js",
+          "bytes": 131099
+        },
+        {
+          "file": "static/chunks/428-0bcaea2ee3a7f57d.js",
+          "bytes": 101383
+        },
+        {
+          "file": "static/chunks/479-848369d03722d363.js",
+          "bytes": 12325
+        },
+        {
+          "file": "static/chunks/476-41b8f2afe6cedee7.js",
+          "bytes": 10318
+        },
+        {
+          "file": "static/chunks/pages/appartamenti-2d6611c962561372.js",
+          "bytes": 9762
+        }
+      ]
+    },
+    "/appartamenti/[title]": {
+      "rawJsBytes": 1111077,
+      "files": [
+        {
+          "file": "static/chunks/webpack-286d2994ba75f3ab.js",
+          "bytes": 4702
+        },
+        {
+          "file": "static/chunks/framework-ebc25da175bbb8c2.js",
+          "bytes": 189705
+        },
+        {
+          "file": "static/chunks/main-a83beeee0bb7572c.js",
+          "bytes": 131099
+        },
+        {
+          "file": "static/chunks/4231c273-c7efa5697ef5ead8.js",
+          "bytes": 98480
+        },
+        {
+          "file": "static/chunks/428-0bcaea2ee3a7f57d.js",
+          "bytes": 101383
+        },
+        {
+          "file": "static/chunks/45-1d93439c36ab5230.js",
+          "bytes": 563622
+        },
+        {
+          "file": "static/chunks/476-41b8f2afe6cedee7.js",
+          "bytes": 10318
+        },
+        {
+          "file": "static/chunks/pages/appartamenti/[title]-a2b6c6de8fb19084.js",
+          "bytes": 11768
+        }
+      ]
+    },
+    "/blog": {
+      "rawJsBytes": 332768,
+      "files": [
+        {
+          "file": "static/chunks/webpack-286d2994ba75f3ab.js",
+          "bytes": 4702
+        },
+        {
+          "file": "static/chunks/framework-ebc25da175bbb8c2.js",
+          "bytes": 189705
+        },
+        {
+          "file": "static/chunks/main-a83beeee0bb7572c.js",
+          "bytes": 131099
+        },
+        {
+          "file": "static/chunks/pages/blog-61e116bae7c04b6b.js",
+          "bytes": 7262
+        }
+      ]
+    },
+    "/blog/[slug]": {
+      "rawJsBytes": 334371,
+      "files": [
+        {
+          "file": "static/chunks/webpack-286d2994ba75f3ab.js",
+          "bytes": 4702
+        },
+        {
+          "file": "static/chunks/framework-ebc25da175bbb8c2.js",
+          "bytes": 189705
+        },
+        {
+          "file": "static/chunks/main-a83beeee0bb7572c.js",
+          "bytes": 131099
+        },
+        {
+          "file": "static/chunks/pages/blog/[slug]-fa8496458ced6e3e.js",
+          "bytes": 8865
+        }
+      ]
+    },
+    "/dintorni/[slug]": {
+      "rawJsBytes": 437589,
+      "files": [
+        {
+          "file": "static/chunks/webpack-286d2994ba75f3ab.js",
+          "bytes": 4702
+        },
+        {
+          "file": "static/chunks/framework-ebc25da175bbb8c2.js",
+          "bytes": 189705
+        },
+        {
+          "file": "static/chunks/main-a83beeee0bb7572c.js",
+          "bytes": 131099
+        },
+        {
+          "file": "static/chunks/428-0bcaea2ee3a7f57d.js",
+          "bytes": 101383
+        },
+        {
+          "file": "static/chunks/pages/dintorni/[slug]-f7f660535030c49e.js",
+          "bytes": 10700
+        }
+      ]
+    },
+    "/contatti": {
+      "rawJsBytes": 443960,
+      "files": [
+        {
+          "file": "static/chunks/webpack-286d2994ba75f3ab.js",
+          "bytes": 4702
+        },
+        {
+          "file": "static/chunks/framework-ebc25da175bbb8c2.js",
+          "bytes": 189705
+        },
+        {
+          "file": "static/chunks/main-a83beeee0bb7572c.js",
+          "bytes": 131099
+        },
+        {
+          "file": "static/chunks/428-0bcaea2ee3a7f57d.js",
+          "bytes": 101383
+        },
+        {
+          "file": "static/chunks/pages/contatti-dab99af2f144c9fc.js",
+          "bytes": 17071
+        }
+      ]
+    }
+  }
+}
